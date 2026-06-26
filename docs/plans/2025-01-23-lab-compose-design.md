@@ -85,7 +85,7 @@ services:
 
   # --- Internal Services (8080 range) ---
   capsule-info:
-    image: ghcr.io/f5xc-salesdemos/capsule-info:latest
+    image: ghcr.io/f5-sales-demo/capsule-info:latest
     pull_policy: always
     ports:
       - "8080:8080"
@@ -94,7 +94,7 @@ services:
       - scouter-app
 
   scouter-app:
-    image: ghcr.io/f5xc-salesdemos/scouter-app:latest
+    image: ghcr.io/f5-sales-demo/scouter-app:latest
     pull_policy: always
     ports:
       - "8081:3002"
@@ -102,21 +102,21 @@ services:
 
   # --- Origin Pool Targets (3000 range) ---
   capsule-store:
-    image: ghcr.io/f5xc-salesdemos/capsule-store:latest
+    image: ghcr.io/f5-sales-demo/capsule-store:latest
     pull_policy: always
     ports:
       - "3000:3000"
     restart: always
 
   dragon-radar-api:
-    image: ghcr.io/f5xc-salesdemos/dragon-radar-api:latest
+    image: ghcr.io/f5-sales-demo/dragon-radar-api:latest
     pull_policy: always
     ports:
       - "3001:3001"
     restart: always
 
   gravity-viewer:
-    image: ghcr.io/f5xc-salesdemos/gravity-viewer:latest
+    image: ghcr.io/f5-sales-demo/gravity-viewer:latest
     pull_policy: always
     ports:
       - "3002:3004"
