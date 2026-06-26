@@ -9,7 +9,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  ORG: f5xc-salesdemos
+  ORG: f5-sales-demo
 
 jobs:
   build-and-push:
